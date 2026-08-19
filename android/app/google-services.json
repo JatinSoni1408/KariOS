@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587350095491",
+    "project_id": "karios-1996",
+    "storage_bucket": "karios-1996.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587350095491:android:9fab1861ba2d41b9358db6",
+        "android_client_info": {
+          "package_name": "com.example.kari"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBI1jY_FVChvIU43a6W74FW1fCsB0Nj28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
